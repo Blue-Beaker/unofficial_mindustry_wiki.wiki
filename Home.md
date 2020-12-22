@@ -5,10 +5,10 @@ This wiki aims for missing details from the official one.
 ## Contents
 | Blocks | Items | Liquids | Units | Tech Tree | Sections | Logic | Editor | Others |
 | ------ | ----- | ------- | ----- | --------- | -------- | ----- | ------ | ------ |
-| Turrets |  |  |  |  |  |  |  |  |
-| Drills |  |  |  |  |  |  |  |  |
-| Conveyors |  |  |  |  |  |  |  |  |
-| Pipes |  |  |  |  |  |  |  |  |
+| Turrets |  | Water | Ground |  |  |  |  |  |
+| Drills |  | Slag | Air |  |  |  |  |  |
+| Conveyors |  | Oil | Naval |  |  |  |  |  |
+| Pipes |  | Cryofluid |  |  |  |  |  |  |
 | Power |  |  |  |  |  |  |  |  |
 | Protection |  |  |  |  |  |  |  |  |
 | Factories |  |  |  |  |  |  |  |  |
